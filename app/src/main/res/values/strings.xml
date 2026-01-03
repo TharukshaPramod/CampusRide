@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">CampusRide</string>
+    <string name="campusRide">CampusRide</string>
+    <string name="LaunchQuote">Seamless campus travel at your fingertips \nride smarter, stress less!</string>
+    <string name="HeadON1">Check Your Shuttle Balance</string>
+    <string name="subHeadON1">Track Your Ride Credits Easily!</string>
+    <string name="featON2">Get notified when your balance is low</string>
+    <string name="Continue">Continue</string>
+    <string name="Home">HomePage</string>
+    <string name="rs">Rs. 000</string>
+    <string name="bal">Balance available</string>
+    <string name="pick">PickUp</string>
+    <string name="Desti">Destination</string>
+    <string name="Distance">Distance</string>
+    <string name="edt">Edit</string>
+    <string name="start">Start</string>
+    <string name="Pro">Profile</string>
+    <string name="UN">UserName</string>
+    <string name="Pwd">Password</string>
+    <string name="eml">Email</string>
+    <string name="Phone">Phone</string>
+    <string name="upd">Update</string>
+</resources>
