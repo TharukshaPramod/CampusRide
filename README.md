@@ -270,7 +270,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 👥 Team
 
 - **Project Lead**: [tharuksha pramod /Organization]
-- **UI/UX Design**: [Designer Name]
+- **UI/UX Design**: [Tharuksha pramod]
 - **Backend Development**: [Backend Team]
 - **Mobile Development**: [Mobile Team]
 
